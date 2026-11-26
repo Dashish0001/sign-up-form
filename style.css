@@ -1,0 +1,206 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 35%;
+    background-image: url("https://images.unsplash.com/photo-1585202900225-6d3ac20a6962?auto=format&fit=crop&w=1000&q=80");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-banner {
+    margin-top: 20vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 16px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-banner img {
+    height: 80px;
+    width: auto;
+}
+
+.logo-banner span {
+    color: #ffffff;
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-family: "Skranji", cursive;
+}
+
+.photo-credit {
+    margin-top: auto;
+    margin-bottom: 16px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.85rem;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.photo-credit a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+/* Main Content */
+.content {
+    flex: 1;
+    background-color: #f9fafb;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Intro Section */
+.intro {
+    padding: 0 48px 32px;
+    max-width: 65ch;
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #1f2937;
+}
+
+.intro p {
+    margin: 0 0 16px;
+}
+
+/* White Form Card */
+.form-card {
+    background-color: #ffffff;
+    border: none;
+    margin: 0;
+    padding: 24px 48px 36px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.form-card legend {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1f2937;
+    padding: 0;
+    margin-bottom: 20px;
+    float: left;
+    width: 100%;
+}
+
+/* 2-Column Grid */
+.form-grid {
+    clear: both;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 48px;
+    max-width: 650px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.input-group label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #374151;
+}
+
+.input-group input {
+    padding: 8px 12px;
+    font-size: 1rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 4px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Focus & Invalid States */
+.input-group input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.2);
+}
+
+#password:user-invalid,
+#confirm-password:user-invalid {
+    border-color: #dc2626;
+}
+
+/* Phone Input with Static Country Code */
+.phone-input {
+    display: flex;
+}
+
+.country-code {
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    font-size: 0.95rem;
+    border: 1px solid #e5e7eb;
+    border-right: none;
+    border-radius: 4px 0 0 4px;
+    background-color: #f3f4f6;
+    color: #374151;
+}
+
+.phone-input input {
+    flex: 1;
+    min-width: 0;
+    border-radius: 0 4px 4px 0;
+}
+
+/* Submit Button & Login Link */
+.form-actions {
+    padding: 32px 48px;
+}
+
+.btn-submit {
+    background-color: #596d48;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 12px 44px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #465738;
+}
+
+.login-text {
+    margin-top: 24px;
+    font-size: 0.95rem;
+    color: #1f2937;
+}
+
+.login-text a {
+    color: #596d48;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.login-text a:hover {
+    text-decoration: underline;
+}

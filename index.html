@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up form</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Skranji:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo-banner">
+                <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/the-odin-project/default.svg" alt="The Odin Project logo">
+                <span>ODIN</span>
+            </div>
+
+            <p class="photo-credit">
+                Photo by <a href="https://unsplash.com/@haliewestphoto" target="_blank" rel="noopener noreferrer">Halie West</a> on <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a>
+            </p>
+        </aside>
+
+        <main class="content">
+            <!-- Introduction -->
+            <section class="intro">
+                <p>
+                    Great things start with a single click. Get access to exclusive resources, 
+                    daily challenges, and a community that actually ships.
+                </p>
+                <p><strong>Ready to dive in?</strong></p>
+            </section>
+
+            <!-- Signup form -->
+            <form action="#" method="post" class="signup-form">
+                <fieldset class="form-card">
+                    <legend>Let's do this!</legend>
+
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label for="first-name">First Name</label>
+                            <input type="text" id="first-name" name="first-name" placeholder="First name" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="last-name">Last Name</label>
+                            <input type="text" id="last-name" name="last-name" placeholder="Last name" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="phone">Phone Number</label>
+                            <div class="phone-input">
+                                <span class="country-code">+91</span>
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="9876543210"
+                                    pattern="[0-9]{10}"
+                                    maxlength="10"
+                                    autocomplete="tel-national"
+                                    required
+                                >
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" placeholder="Min. 8 characters" minlength="8" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="confirm-password">Confirm Password</label>
+                            <input type="password" id="confirm-password" name="confirm-password" placeholder="Re-enter password" minlength="8" required>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-submit">Create Account</button>
+                    <p class="login-text">Already have an account? <a href="#">Log in</a></p>
+                </div>
+            </form>
+        </main>
+    </div>
+</body>
+</html>
